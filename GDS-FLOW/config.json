@@ -1,5 +1,5 @@
 {
-    "DESIGN_NAME": "counter",
+    "DESIGN_NAME": "arbiter",
     "VERILOG_FILES": "dir::../RTL-SIM/verification/includes.v",
     "CLOCK_PORT": "clk",
     "CLOCK_PERIOD": 10,

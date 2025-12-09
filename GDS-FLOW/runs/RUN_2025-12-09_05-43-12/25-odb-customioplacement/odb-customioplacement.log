@@ -1,0 +1,24 @@
+[WARNING ORD-0039] .openroad ignored with -python
+[WARNING] Overriding minimum distance 0.1 with 0.9 for pins on side E to avoid overlap.
+Top-level design name: arbiter
+Block boundaries: 0 0 41875 52595
+Horizontal Tracks Origin: 340, Count: 77, Step: 680
+Vertical Tracks Origin: 230, Count: 91, Step: 460
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  4
+Total pin count:  4
+Tracks count:  39
+Tracks per pin:  9
+Used tracks count:  28
+Unused track count:  11
+Starting track index:  5
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  6
+Total pin count:  6
+Tracks count:  39
+Tracks per pin:  6
+Used tracks count:  31
+Unused track count:  8
+Starting track index:  4

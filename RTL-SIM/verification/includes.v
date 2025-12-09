@@ -1,2 +1,2 @@
 // Module Codes
-`include "../rtl/counter.v"
+`include "../rtl/arbiter.sv"

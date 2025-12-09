@@ -1,0 +1,29 @@
+101. Printing statistics.
+
+=== arbiter ===
+
+   Number of wires:                 18
+   Number of wire bits:             24
+   Number of public wires:           8
+   Number of public wire bits:      14
+   Number of ports:                  4
+   Number of port bits:             10
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     sky130_fd_sc_hd__a41o_2         2
+     sky130_fd_sc_hd__and2b_2        2
+     sky130_fd_sc_hd__and3b_2        1
+     sky130_fd_sc_hd__and4bb_2       1
+     sky130_fd_sc_hd__dfrtp_2        4
+     sky130_fd_sc_hd__inv_2          1
+     sky130_fd_sc_hd__nand2b_2       3
+     sky130_fd_sc_hd__nor2_2         1
+     sky130_fd_sc_hd__nor3b_2        1
+     sky130_fd_sc_hd__o41a_2         1
+     sky130_fd_sc_hd__or3b_2         1
+
+   Chip area for module '\arbiter': 237.728000
+     of which used for sequential elements: 105.100800 (44.21%)
+

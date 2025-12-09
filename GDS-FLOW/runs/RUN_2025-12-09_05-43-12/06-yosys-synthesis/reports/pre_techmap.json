@@ -1,0 +1,47 @@
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/userx/projects/arbiter_rr/GDS-FLOW/runs/RUN_2025-12-09_05-43-12/tmp/b89007e6689248268dfdf2c90dba4299.lib ",
+   "modules": {
+      "\\arbiter": {
+         "num_wires":         19,
+         "num_wire_bits":     28,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 14,
+         "num_ports":         4,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 8,
+            "$_DFF_PN0_": 4,
+            "$_MUX_": 4,
+            "$_NOT_": 1,
+            "$_ORNOT_": 1,
+            "$_OR_": 4
+         }
+      }
+   },
+      "design": {
+         "num_wires":         19,
+         "num_wire_bits":     28,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 14,
+         "num_ports":         4,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 8,
+            "$_DFF_PN0_": 4,
+            "$_MUX_": 4,
+            "$_NOT_": 1,
+            "$_ORNOT_": 1,
+            "$_OR_": 4
+         }
+      }
+}
+

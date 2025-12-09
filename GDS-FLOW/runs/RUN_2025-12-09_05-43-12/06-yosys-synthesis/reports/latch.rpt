@@ -1,0 +1,4 @@
+
+15. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\arbiter.\mask' from process `\arbiter.$proc$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:0$10'.
+No latch inferred for signal `\arbiter.$fordecl_block$2.i' from process `\arbiter.$proc$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:0$10'.

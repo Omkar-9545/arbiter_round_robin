@@ -7,8 +7,8 @@ module arbiter #
 	(
 	input  logic clk,
 	input  logic reset,
-	input  logic [WIDTH-1:0] req_i,	
-	output logic [WIDTH-1:0] gnt_o
+	input  logic [N-1:0] req_i,	
+	output logic [N-1:0] gnt_o
 	);
 
 	//Defining intermediate signals and wires

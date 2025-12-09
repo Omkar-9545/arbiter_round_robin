@@ -1,0 +1,14 @@
+%Warning-GENUNNAMED: /home/userx/projects/arbiter_rr/RTL-SIM/rtl/arbiter.sv:35:2: Unnamed generate block 'genblk1' (IEEE 1800-2017 27.6)
+                                                                                : ... Suggest assign a label with 'begin : gen_<label_name>'
+   35 |  for(genvar j=1; j < N; j=j+1) begin
+      |  ^~~
+                     /home/userx/projects/arbiter_rr/RTL-SIM/verification/includes.v:3:1: ... note: In file included from 'includes.v'
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.018
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-COMBDLY: /home/userx/projects/arbiter_rr/RTL-SIM/rtl/arbiter.sv:44:12: Non-blocking assignment '<=' in combinational logic process
+                                                                              : ... This will be executed as a blocking assignment '='!
+   44 |    mask[i] <= mask[i+1] | last_gnt[i];
+      |            ^~
+                  /home/userx/projects/arbiter_rr/RTL-SIM/verification/includes.v:3:1: ... note: In file included from 'includes.v'
+                  *** See https://verilator.org/warn/COMBDLY before disabling this,
+                  else you may end up with different sim results.

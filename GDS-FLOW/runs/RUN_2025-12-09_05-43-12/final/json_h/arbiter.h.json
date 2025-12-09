@@ -1,0 +1,450 @@
+{
+  "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+  "modules": {
+    "arbiter": {
+      "attributes": {
+        "hdlname": "arbiter",
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:3.1-48.10"
+      },
+      "parameter_default_values": {
+        "N": "00000000000000000000000000000100"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "reset": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "req_i": {
+          "direction": "input",
+          "bits": [ 4, 5, 6, 7 ]
+        },
+        "gnt_o": {
+          "direction": "output",
+          "bits": [ 8, 9, 10, 11 ]
+        }
+      },
+      "cells": {
+        "$and$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:28$7": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:28.22-28.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12, 13, 14, 15 ],
+            "B": [ 4, 5, 6, 7 ],
+            "Y": [ 16, 17, 18, 19 ]
+          }
+        },
+        "$and$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$17": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.21-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 21 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$and$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$20": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.21-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 23 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$and$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$23": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.21-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "B": [ 25 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$logic_not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$16": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$logic_not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$19": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$logic_not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$22": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:28$6": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:28.22-28.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 29, 30, 31 ],
+            "Y": [ 12, 13, 14, 15 ]
+          }
+        },
+        "$or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:44$12": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:44.15-44.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "B": [ 32 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$procdff$28": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:20.2-25.5"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 8, 9, 10, 11 ],
+            "Q": [ 28, 29, 32, 31 ]
+          }
+        },
+        "$reduce_or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:31$8": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:31.19-31.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$reduce_or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$18": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 20 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$reduce_or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$21": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 20, 22 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$ternary$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:31$9": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:31.19-31.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 5, 6, 7 ],
+            "B": [ 16, 17, 18, 19 ],
+            "S": [ 33 ],
+            "Y": [ 8, 20, 22, 24 ]
+          }
+        }
+      },
+      "netnames": {
+        "$logic_not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$16_Y": {
+          "hide_name": 1,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          }
+        },
+        "$logic_not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$19_Y": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          }
+        },
+        "$logic_not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$22_Y": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          }
+        },
+        "$not$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:28$6_Y": {
+          "hide_name": 1,
+          "bits": [ 12, 13, 14, 15 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:28.22-28.27"
+          }
+        },
+        "$reduce_or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:31$8_Y": {
+          "hide_name": 1,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:31.19-31.30"
+          }
+        },
+        "$reduce_or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$18_Y": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          }
+        },
+        "$reduce_or$/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36$21_Y": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:36.34-36.50"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:8.15-8.18"
+          }
+        },
+        "gnt_o": {
+          "hide_name": 0,
+          "bits": [ 8, 9, 10, 11 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:11.23-11.28"
+          }
+        },
+        "last_gnt": {
+          "hide_name": 0,
+          "bits": [ 28, 29, 32, 31 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:15.16-15.24"
+          }
+        },
+        "mask": {
+          "hide_name": 0,
+          "bits": [ 28, 29, 30, 31 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:16.23-16.27"
+          }
+        },
+        "masked_req": {
+          "hide_name": 0,
+          "bits": [ 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:17.16-17.26"
+          }
+        },
+        "req_i": {
+          "hide_name": 0,
+          "bits": [ 4, 5, 6, 7 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:10.23-10.28"
+          }
+        },
+        "req_vec": {
+          "hide_name": 0,
+          "bits": [ 8, 20, 22, 24 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:18.16-18.23"
+          }
+        },
+        "reset": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/userx/projects/arbiter_rr/RTL-SIM/verification/../rtl/arbiter.sv:9.15-9.20"
+          }
+        }
+      }
+    }
+  }
+}

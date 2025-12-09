@@ -1,0 +1,109 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _26_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  2.000000    2.000000 ^ input external delay
+     4    0.018057    0.087002    0.059521    2.059521 ^ reset (in)
+                                                         reset (net)
+                      0.087003    0.000000    2.059521 ^ _26_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+                                              2.059521   data arrival time
+
+                                 10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock source latency
+     4    0.011256    0.057013    0.038093   10.038094 ^ clk (in)
+                                                         clk (net)
+                      0.057014    0.000000   10.038094 ^ _26_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                 -0.250000    9.788094   clock uncertainty
+                                  0.000000    9.788094   clock reconvergence pessimism
+                                  0.210363    9.998457   library recovery time
+                                              9.998457   data required time
+---------------------------------------------------------------------------------------------
+                                              9.998457   data required time
+                                             -2.059521   data arrival time
+---------------------------------------------------------------------------------------------
+                                              7.938935   slack (MET)
+
+
+Startpoint: req_i[2] (input port clocked by clk)
+Endpoint: gnt_o[3] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  2.000000    2.000000 ^ input external delay
+     3    0.007227    0.039088    0.025024    2.025024 ^ req_i[2] (in)
+                                                         req_i[2] (net)
+                      0.039088    0.000000    2.025024 ^ _12_/C_N (sky130_fd_sc_hd__or3b_2)
+     1    0.002666    0.075504    0.427866    2.452890 v _12_/X (sky130_fd_sc_hd__or3b_2)
+                                                         _02_ (net)
+                      0.075504    0.000007    2.452897 v _18_/A2 (sky130_fd_sc_hd__a41o_2)
+     5    0.047897    0.136883    0.360002    2.812899 v _18_/X (sky130_fd_sc_hd__a41o_2)
+                                                         gnt_o[0] (net)
+                      0.136883    0.000013    2.812912 v _23_/A_N (sky130_fd_sc_hd__and4bb_2)
+     2    0.038567    0.233388    0.477005    3.289917 ^ _23_/X (sky130_fd_sc_hd__and4bb_2)
+                                                         gnt_o[3] (net)
+                      0.233388    0.000510    3.290428 ^ gnt_o[3] (out)
+                                              3.290428   data arrival time
+
+                                 10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock network delay (propagated)
+                                 -0.250000    9.750000   clock uncertainty
+                                  0.000000    9.750000   clock reconvergence pessimism
+                                 -2.000000    7.750000   output external delay
+                                              7.750000   data required time
+---------------------------------------------------------------------------------------------
+                                              7.750000   data required time
+                                             -3.290428   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.459572   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+Writing metric design__max_slew_violation__count__corner:nom_tt_025C_1v80: 0
+max fanout violation count 0
+Writing metric design__max_fanout_violation__count__corner:nom_tt_025C_1v80: 0
+max cap violation count 0
+Writing metric design__max_cap_violation__count__corner:nom_tt_025C_1v80: 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
