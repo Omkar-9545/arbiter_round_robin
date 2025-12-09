@@ -5,7 +5,6 @@ module tb;
 
 reg clk,reset;
 reg [3:0] req_i;
-wire [3:0] mask;
 wire [3:0] gnt_o;
 
 
@@ -15,7 +14,6 @@ arbiter dut(
     .reset(reset),
     .clk(clk),
     .req_i(req_i),
-    .mask(mask),
     .gnt_o(gnt_o)
 );
 

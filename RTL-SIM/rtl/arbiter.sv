@@ -8,13 +8,12 @@ module arbiter #
 	input  logic clk,
 	input  logic reset,
 	input  logic [N-1:0] req_i,
-	output logic [N-1:0] mask,	
 	output logic [N-1:0] gnt_o
 	);
 
 	//Defining intermediate signals and wires
 	logic [N-1:0] last_gnt;		//last granted port
-        //logic [N-1:0] mask;		//mask to look into other side of last request served
+        logic [N-1:0] mask;		//mask to look into other side of last request served
 	logic [N-1:0] masked_req;	// masked request
 	logic [N-1:0] req_vec;		//request vector
 

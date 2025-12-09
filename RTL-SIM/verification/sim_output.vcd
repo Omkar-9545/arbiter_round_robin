@@ -1,5 +1,5 @@
 $date
-	Tue Dec  9 11:25:12 2025
+	Tue Dec  9 11:30:47 2025
 $end
 $version
 	Icarus Verilog
@@ -8,179 +8,168 @@ $timescale
 	1ps
 $end
 $scope module tb $end
-$var wire 4 ! mask [3:0] $end
-$var wire 4 " gnt_o [3:0] $end
-$var reg 1 # clk $end
-$var reg 4 $ req_i [3:0] $end
-$var reg 1 % reset $end
+$var wire 4 ! gnt_o [3:0] $end
+$var reg 1 " clk $end
+$var reg 4 # req_i [3:0] $end
+$var reg 1 $ reset $end
 $scope module dut $end
-$var wire 1 # clk $end
-$var wire 4 & masked_req [3:0] $end
-$var wire 4 ' req_i [3:0] $end
-$var wire 1 % reset $end
-$var wire 4 ( req_vec [3:0] $end
-$var wire 4 ) gnt_o [3:0] $end
-$var parameter 32 * N $end
-$var reg 4 + last_gnt [3:0] $end
-$var reg 4 , mask [3:0] $end
+$var wire 1 " clk $end
+$var wire 4 % masked_req [3:0] $end
+$var wire 4 & req_i [3:0] $end
+$var wire 1 $ reset $end
+$var wire 4 ' req_vec [3:0] $end
+$var wire 4 ( gnt_o [3:0] $end
+$var parameter 32 ) N $end
+$var reg 4 * last_gnt [3:0] $end
+$var reg 4 + mask [3:0] $end
 $scope begin genblk1[1] $end
-$var parameter 2 - j $end
+$var parameter 2 , j $end
 $upscope $end
 $scope begin genblk1[2] $end
-$var parameter 3 . j $end
+$var parameter 3 - j $end
 $upscope $end
 $scope begin genblk1[3] $end
-$var parameter 3 / j $end
+$var parameter 3 . j $end
 $upscope $end
 $scope begin $ivl_for_loop0 $end
-$var integer 32 0 i [31:0] $end
+$var integer 32 / i [31:0] $end
 $upscope $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
 $comment Show the parameter values. $end
 $dumpall
-b11 /
-b10 .
-b1 -
-b100 *
+b11 .
+b10 -
+b1 ,
+b100 )
 $end
 #0
 $dumpvars
-b11111111111111111111111111111111 0
-b0 ,
+b11111111111111111111111111111111 /
 b0 +
-b0 )
+b0 *
 b0 (
 b0 '
 b0 &
-0%
-b0 $
-0#
-b0 "
+b0 %
+0$
+b0 #
+0"
 b0 !
 $end
 #5000
-1#
+1"
 #10000
-0#
-1%
+0"
+1$
 #15000
-b1 "
-b1 )
-b1111 &
-b1111 (
-1#
-b1111 $
+b1 !
+b1 (
+b1111 %
 b1111 '
+1"
+b1111 #
+b1111 &
 #20000
-0#
+0"
 #25000
-b10 "
-b10 )
-b1110 (
-b1110 &
-b1 !
-b1 ,
-b11111111111111111111111111111111 0
-b1 +
-1#
-#30000
-0#
-#35000
-b100 "
-b100 )
-b1100 (
-b1100 &
-b11111111111111111111111111111111 0
-b11 !
-b11 ,
-b10 +
-1#
-#40000
-0#
-#45000
-b1000 "
-b1000 )
-b1000 (
-b1000 &
-b11111111111111111111111111111111 0
-b111 !
-b111 ,
-b100 +
-1#
-#50000
-0#
-#55000
-b1 "
-b1 )
-b1111 (
-b0 &
-b11111111111111111111111111111111 0
-b1111 !
-b1111 ,
-b1000 +
-1#
-#60000
-0#
-#65000
-b10 &
-b11111111111111111111111111111111 0
-b1 !
-b1 ,
-b1 +
-b10 "
-b10 )
+b10 !
 b10 (
-1#
-b10 $
-b10 '
-#70000
-0#
-#75000
-b1000 "
-b1000 )
-b11111111111111111111111111111111 0
-b11 !
-b11 ,
-b10 +
-b1000 (
-b1000 &
-1#
-b1011 $
-b1011 '
-#80000
-0#
-#85000
-b11111111111111111111111111111111 0
-b1111 !
-b1111 ,
-b1000 +
-b1 "
-b1 )
-b1101 (
-b0 &
-1#
-b1101 $
-b1101 '
-#90000
-0#
-#95000
-b11111111111111111111111111111111 0
-b1 !
-b1 ,
+b1110 '
+b1110 %
 b1 +
-b0 "
-b0 )
-b0 (
-1#
-b0 $
-b0 '
-#100000
-0#
-#105000
-b11111111111111111111111111111111 0
+b11111111111111111111111111111111 /
+b1 *
+1"
+#30000
+0"
+#35000
+b100 !
+b100 (
+b1100 '
+b1100 %
+b11111111111111111111111111111111 /
+b11 +
+b10 *
+1"
+#40000
+0"
+#45000
+b1000 !
+b1000 (
+b1000 '
+b1000 %
+b11111111111111111111111111111111 /
+b111 +
+b100 *
+1"
+#50000
+0"
+#55000
+b1 !
+b1 (
+b1111 '
+b0 %
+b11111111111111111111111111111111 /
+b1111 +
+b1000 *
+1"
+#60000
+0"
+#65000
+b10 %
+b11111111111111111111111111111111 /
+b1 +
+b1 *
+b10 !
+b10 (
+b10 '
+1"
+b10 #
+b10 &
+#70000
+0"
+#75000
+b1000 !
+b1000 (
+b11111111111111111111111111111111 /
+b11 +
+b10 *
+b1000 '
+b1000 %
+1"
+b1011 #
+b1011 &
+#80000
+0"
+#85000
+b11111111111111111111111111111111 /
+b1111 +
+b1000 *
+b1 !
+b1 (
+b1101 '
+b0 %
+1"
+b1101 #
+b1101 &
+#90000
+0"
+#95000
+b11111111111111111111111111111111 /
+b1 +
+b1 *
 b0 !
-b0 ,
+b0 (
+b0 '
+1"
+b0 #
+b0 &
+#100000
+0"
+#105000
+b11111111111111111111111111111111 /
 b0 +
-1#
+b0 *
+1"
