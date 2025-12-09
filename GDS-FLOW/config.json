@@ -1,0 +1,9 @@
+{
+    "DESIGN_NAME": "counter",
+    "VERILOG_FILES": "dir::../RTL-SIM/verification/includes.v",
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10,
+    "FP_CORE_UTIL": 25,
+    "FP_PIN_ORDER_CFG": "dir::pin_order.cfg"
+
+}
