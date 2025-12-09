@@ -7,13 +7,14 @@ module arbiter #
 	(
 	input  logic clk,
 	input  logic reset,
-	input  logic [N-1:0] req_i,	
+	input  logic [N-1:0] req_i,
+	output logic [N-1:0] mask,	
 	output logic [N-1:0] gnt_o
 	);
 
 	//Defining intermediate signals and wires
 	logic [N-1:0] last_gnt;		//last granted port
-        logic [N-1:0] mask;		//mask to look into other side of last request served
+        //logic [N-1:0] mask;		//mask to look into other side of last request served
 	logic [N-1:0] masked_req;	// masked request
 	logic [N-1:0] req_vec;		//request vector
 
@@ -41,8 +42,8 @@ module arbiter #
 		mask = {N{1'b0}};
 		mask[N-1] = last_gnt[N-1];
 		for(integer i = N-2; i >= 0; i = i-1) begin
-			mask[i] <= mask[i+1] | last_gnt[i];
-		end	
+			mask[i] = mask[i+1] | last_gnt[i];
+		end
 	end	
 
 endmodule	

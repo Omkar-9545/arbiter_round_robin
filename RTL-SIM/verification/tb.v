@@ -3,17 +3,20 @@
 
 module tb;
 
-reg clk,rst,mode;
-wire [4:0] cnt;
+reg clk,reset;
+reg [3:0] req_i;
+wire [3:0] mask;
+wire [3:0] gnt_o;
 
 
 always #5 clk = ~clk ;
 
-counter dut(
-    .rst(rst),
+arbiter dut(
+    .reset(reset),
     .clk(clk),
-    .cnt(cnt),
-    .mode(mode)
+    .req_i(req_i),
+    .mask(mask),
+    .gnt_o(gnt_o)
 );
 
 initial begin
@@ -27,13 +30,22 @@ end
 
 initial begin
     clk = 0;
-    rst = 0;
-    mode = 0;
-    #11;
-    rst = 1;
-
-    #60
-    mode = 1;
+    reset = 0;
+    req_i = 4'b0;
+    #10;
+    reset = 1;
+    #5
+    req_i = 4'b1111;
+    #50
+    req_i = 4'b0010;
+    #10
+    req_i = 4'b1011;
+    #10
+    req_i = 4'b1101;
+    #10
+    req_i = 4'b0;
+    #10
+    $finish;
 end
 
 
